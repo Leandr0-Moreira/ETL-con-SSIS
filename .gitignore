@@ -1,0 +1,19 @@
+# Ignore Visual Studio cache
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.db
+*.log
+
+# SSIS build artifacts
+*.dtsx.meta
+*.ispac
+*.dtproj.user
+
+# SQL temp files
+*.mdf
+*.ldf
+
